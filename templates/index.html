@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Helper</title>
+
+   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<nav>
+    <div class="logo">Digital Helper</div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+    </div>
+</nav>
+    <header>
+       <h1>Digital Helper Kenya</h1>
+<p>Choose a government service and follow the guided steps.</p>
+    </header>
+
+    <section class="search-section">
+        <input type="text" placeholder="What do you need help with?">
+    </section>
+
+    <section class="services">
+
+        <a href="/driving-license" class="card-link">
+    <div class="card">
+        <h2>Driving License Renewal</h2>
+        <p>Step-by-step NTSA renewal guide.</p>
+    </div>
+    <div class="card">
+    <h2>Certificate of Good Conduct</h2>
+    <p>Apply through eCitizen and DCI services.</p>
+</div>
+
+<div class="card">
+    <h2>ID Replacement</h2>
+    <p>Replace a lost or damaged national ID.</p>
+</div>
+
+<div class="card">
+    <h2>Business Registration</h2>
+    <p>Register a new business name online.</p>
+</div>
+         </a>
+
+        <div class="card">
+            <h2>Good Conduct</h2>
+            <p>Learn how to apply easily.</p>
+        </div>
+
+        <div class="card">
+            <h2>ID Replacement</h2>
+            <p>Replace lost or damaged ID cards.</p>
+        </div>
+
+    </section>
+
+</body>
+</html>

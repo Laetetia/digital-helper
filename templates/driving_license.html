@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving License Renewal</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<a href="/" class="back-btn">← Back to Home</a>
+    <header>
+        <h1>Driving License Renewal</h1>
+        <p>Follow these simple steps</p>
+    </header>
+
+    <section class="services">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/login.png') }}" alt="Login">
+
+            <h2>Login to eCitizen</h2>
+            <p>Key in your log in details. You can use email address or your National Identity number and a password. You can use the eCitizen forgot password option if you don't remember your eCitizen password.</p>
+            <p>An unique eCitizen verification code will be sent to either your email address or phone number. Depending on the option you select.</p>
+            <img src="{{ url_for('static', filename='images/verification.png') }}" alt="Login">
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/ntsa.png') }}" alt="NTSA">
+
+            <h2>Open NTSA Services</h2>
+            <p>On the e-citizen dashboard search and select National Transport and Safety Authority option.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/renewal.png') }}" alt="Renewal">
+
+            <h2>Choose Driving License Renewal</h2>
+            <p>Choose  Driving License from the services available.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/Payment.png') }}" alt="Payment">
+
+            <h2>Make payment</h2>
+            <p>Once you have filled all the information, you will be prompted to payment page.
+                Multiple payment options are supported e.g KCB, Equity, ABSA, Mpesa, Airtel Money, Cooperative Bank
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/receipt.png') }}" alt="Payment">
+3
+            <h2>Download Receipt</h2>
+            <p>After successful payment, download and print your renewal acknowledgment slip and payment receipt,
+                 with collection information. You will be required to present it during collection to avoid delay and inconveniences</p>
+        </div>
+
+    </section>
+
+</body>
+</html>
